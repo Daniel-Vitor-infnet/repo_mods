@@ -16,14 +16,20 @@
                   {
                       "path":  "BepInEx/plugins/Eberk-Cats/Cats.repobundle",
                       "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__Eberk-Cats__Cats.repobundle",
-                      "size":  132354424,
-                      "sha256":  "ba9750b76174f69472e4cdeb0cd163fa247f3941f1e9155716bd361487b44246"
+                      "size":  135031614,
+                      "sha256":  "416852672d4942fe1dd55a1872accded15963996a65b0eefdef7efc1026e04a3"
                   },
                   {
                       "path":  "BepInEx/plugins/The_Scratching_Post/The_Scratching_Post.repobundle",
                       "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__The_Scratching_Post__The_Scratching_Post.repobundle",
                       "size":  273960355,
                       "sha256":  "fad14b93c0c7c209cf8de79f18871248e4f8a1fab13dcb5956e71a2a3a15544f"
+                  },
+                  {
+                      "path":  "BepInEx/plugins/Woopsy-After_Hours_Elementary/AfterHoursElementary.repobundle",
+                      "url":  "https://github.com/Daniel-Vitor-infnet/repo_mods_git_beta/releases/download/large-assets/BepInEx__plugins__Woopsy-After_Hours_Elementary__AfterHoursElementary.repobundle",
+                      "size":  538596865,
+                      "sha256":  "617cd25388b7765e76603cdb45363b88179db481363693285c81c8445ea65946"
                   }
               ]
 }
