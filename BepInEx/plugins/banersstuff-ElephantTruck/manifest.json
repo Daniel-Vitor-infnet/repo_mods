@@ -1,6 +1,6 @@
 {
   "name": "ElephantTruck",
-  "version_number": "0.3.0",
+  "version_number": "0.3.1",
   "website_url": "",
   "description": "Replaces the R.E.P.O. truck with an olive Elephant, animated tracks, a walkable interior, folding stabilizers and dynamic lighting.",
   "dependencies": [

@@ -1,6 +1,6 @@
 {
     "name": "Doggie",
-    "version_number": "0.9.5",
+    "version_number": "0.9.6",
     "website_url": "",
     "description": "Adds SCP-939, the Doggie, as an enemy. It's blind, but it hears everything. Stay quiet, and don't trust every voice you hear.",
     "dependencies": [
